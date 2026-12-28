@@ -1,0 +1,9 @@
+.DS_Store
+.idea
+*~
+*.class
+/bin/
+/Main.pid
+/log
+/roll_log*
+/daily_roll_log*
