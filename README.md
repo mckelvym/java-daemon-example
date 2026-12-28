@@ -6,7 +6,7 @@ Java daemon skeleton with a pidfile, closed standard streams, a shutdown hook an
 
 ## Context
 
-This is an Eclipse project for Java 6 from August 2009.
+This is an Eclipse project for Java 6.
 The design comes from Peter Williams' blog post [Java Daemon](https://barelyenough.org/blog/2005/03/java-daemon/) (2005).
 The same daemon code is in assignment 3 and the email server of [internet-application-protocols-cmps598](https://github.com/mckelvym/internet-application-protocols-cmps598).
 
